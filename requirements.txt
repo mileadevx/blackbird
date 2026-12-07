@@ -12,7 +12,7 @@ mdurl==0.1.2
 multidict==6.6.2
 pillow==11.3.0
 propcache==0.3.2
-Pygments==2.19.2
+Pygments==2.20.0
 python-dotenv==1.1.1
 reportlab==4.4.2
 requests==2.32.4
